@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    {% include 'components/_styles.html' %}
+
+<meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+
+    <title>
+        {% block title %}
+        Car.hub
+        {% endblock title%}
+    </title>
+
+</head>
+<body>
+<div class="container">
+
+    {% include 'components/_header.html' %}
+
+
+    <div class="d-flex justify-content-between mt-5 mb-5">
+        {% block content %}
+        {% endblock content%}
+    </div>
+
+
+    {% include 'components/_footer.html' %}
+
+</div>
+
+{% include 'components/_scripts.html' %}
+
+</body>
+</html>

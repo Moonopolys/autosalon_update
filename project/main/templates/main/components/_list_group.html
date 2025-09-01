@@ -1,0 +1,7 @@
+<div class="list-group list-group-light">
+    {% for brand in brands %}
+    <a href="{% url 'by_brand' brand.pk %}"
+       class="list-group-item list-group-item-action px-3 border-0">
+        {{ brand.name }}</a>
+    {% endfor %}
+</div>

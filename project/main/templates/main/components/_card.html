@@ -1,0 +1,19 @@
+<div class="col">
+    <div class="card h-100">
+        {% if cars.image %}
+        <img src="{{ cars.image.url }}" class="carsd-img-top" width="469" height="160" loading="lazy"
+             alt="{{ cars.name }}">
+        {% endif %}
+        <div class="card-body">
+                <h5 class="carsd-name">{{ cars.name }}</h5>
+            <p class="card-text">
+                {{ cars.description|truncatewords:10 }}
+            </p>
+            <a href="https://ru.wikipedia.org/wiki/">
+            </a>
+        </div>
+        <div class="carsd-footer">
+            <small class="text-muted">{{ cars.year }}</small>
+        </div>
+    </div>
+</div>
