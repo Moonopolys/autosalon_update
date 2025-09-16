@@ -38,6 +38,10 @@
                     <li class="nav-item">
                         <a class="nav-link" href="#">Projects</a>
                     </li>
+                    {% if request.user.is_authenticated %}
+                    <li class="nav-item"><a class="nav-link" href="{% url 'login' %}">Kirish</a></li>
+                    <li class="nav-item"><a class="nav-link" href="{% url 'register' %}">Ro'yxatdan o'tish</a></li>
+                    {% endif %}
                 </ul>
                 <!-- Left links -->
             </div>
